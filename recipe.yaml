@@ -44,6 +44,9 @@ requirements:
     - six >=1.16.0, 1.*
     - vectormath 0.2.*
     - standard-imghdr 3.13.*
+  run_constraints:
+    # CVE-2026-115557: fixed in Python 3.12.16, 3.13.18, and 3.14.10
+    - python >=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10
 
 tests:
   - python:
